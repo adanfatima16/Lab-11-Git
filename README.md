@@ -1,5 +1,5 @@
-# Storage Estimator - Main Version
-# Storage Estimator
+
+# Storage Estimator - Feature Version
 
 ## Purpose
 This Python program estimates storage requirements based on user inputs from the Lab 10 activity.
